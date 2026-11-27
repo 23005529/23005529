@@ -1,6 +1,6 @@
 # Hey there, I'm Aliya Sheema! 👋
 
-### 💻 Aspiring Web Developer | Data Analyst | Technology Enthusiast
+### 💻 Aspiring Data Analyst | Web Developer | Technology Enthusiast
 
 Welcome to my GitHub profile! ✨ I'm someone who loves exploring technology, experimenting with ideas, and turning them into meaningful projects. I'm interested in building creative web applications and discovering insights through data.
 
